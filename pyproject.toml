@@ -1,0 +1,16 @@
+[project]
+name = "pubmate-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiogram>=3.30.0",
+    "aiomysql>=0.3.2",
+    "aioredis>=2.0.1",
+    "alembic>=1.18.5",
+    "cachetools>=7.1.6",
+    "environs>=15.0.1",
+    "redis>=8.0.1",
+    "sqlalchemy>=2.0.51",
+]
